@@ -1,3 +1,3 @@
-# How to submit changes
+# Submitting Changes
 
 The biggest rule to understand for this repo is that no one, not a one, ever, ever, ever, ever, ever, EVER commits code into the master branch without a code review (I'm going to make that impossible anyway ;)). If you want to submit a change you must first create a new branch then push that branch to this repo. When you feel it is ready to be sent into the master branch create a pull request by clicking the 'Pull requests' button at the top of the menu and following the steps. After a code review is complete, then it is placed in the master branch.
