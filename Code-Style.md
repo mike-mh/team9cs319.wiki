@@ -8,5 +8,10 @@ https://www.python.org/dev/peps/pep-0008/
 ## Java
 https://google.github.io/styleguide/javaguide.html
 
-## Angular
+## JavaScript (including NodeJS)
+https://github.com/airbnb/javascript
+
+## AngularJS
 https://github.com/johnpapa/angular-styleguide
+
+
