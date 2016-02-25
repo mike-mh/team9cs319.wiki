@@ -20,6 +20,8 @@ If you do not have a Linux machine, it is highly recommended you install it on y
 ### Paho and Mosquitto
 Professor Ahmed has already pointed us to the [Paho](http://www.eclipse.org/paho/) and [http://mosquitto.org/](Mosquitto) projects. Paho provides us with Android utilities that will allow us to publish data from an Android's acceleration sensor to an MQTT broker. And Mosquitto is going to serve as that broker. Both of these projects are standalone and we will only use their libraries to integrate with our code base. There will be wiki pages on how to set these up fairly soon.
 
+
+If you want to install mosquitto on mac follow the following link http://www.xappsoftware.com/wordpress/2014/10/30/install-mosquitto-on-mac-os-x/
 ### Android
 The wonderfully complicated-ish framework known as Android. Brush up on your understand of XML parsing, threading and Java. A basic tutorial can be found here if you never got your feet wet with Android before or CS210 was a long time ago [click here](https://developer.android.com/training/basics/firstapp/index.html). 
 
