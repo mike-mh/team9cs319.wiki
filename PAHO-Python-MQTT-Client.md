@@ -1,1 +1,0 @@
-# PAHO Python MQTT Client
