@@ -35,8 +35,11 @@ I haven't tried running the apps through Eclipse yet but if anyone has and feels
 ### MongoDB
 MongoDB is a NoSQL database that stores data as a series of JSON objects rather than the traditional SQL model. You can find instrucations for installing it on Ubuntu [here](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/).
 
+### NodeJS
+The sever software that will run DCH and serve the DCAPP files. (Should write more later)
+
 ### AngularJS
-This is a client side framework which could be used for our webapp in the Flask server.
+This is a client side framework which could be used for our webapp in the NodeJS server.
 
 ### d3.js
 This little guy is gorgeous http://d3js.org/. A bunch of beautiful and ready to deploy module to represent the data in our MongoDB graphically.
