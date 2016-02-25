@@ -22,6 +22,7 @@ Professor Ahmed has already pointed us to the [Paho](http://www.eclipse.org/paho
 
 
 If you want to install mosquitto on mac follow the following link http://www.xappsoftware.com/wordpress/2014/10/30/install-mosquitto-on-mac-os-x/
+
 ### Android
 The wonderfully complicated-ish framework known as Android. Brush up on your understand of XML parsing, threading and Java. A basic tutorial can be found here if you never got your feet wet with Android before or CS210 was a long time ago [click here](https://developer.android.com/training/basics/firstapp/index.html). 
 
@@ -34,28 +35,21 @@ I haven't tried running the apps through Eclipse yet but if anyone has and feels
 ### MongoDB
 MongoDB is a NoSQL database that stores data as a series of JSON objects rather than the traditional SQL model. You can find instrucations for installing it on Ubuntu [here](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/).
 
-### Flask (for now)
-Flask is a lightweight Python based web server that can be used for both accessing our MongoDB and sending that data back to the user in a web app.
-
-### Paho Python MQTT Client
-This will serve as the workhorse to place data streamed from the MQTT broker and Android devices into our MongoDB. You can read more about it [here](https://eclipse.org/paho/clients/python/).
-
-### AngularJS (*possibly*)
+### AngularJS
 This is a client side framework which could be used for our webapp in the Flask server.
 
-### d3.js (*possibly*)
+### d3.js
 This little guy is gorgeous http://d3js.org/. A bunch of beautiful and ready to deploy module to represent the data in our MongoDB graphically.
 
+### JSON schema
+We have a JSON schema for all data handled by MAADC (this project). Need to write more here.
 
 ## TO-DOs:
 
 There are some fairly big to-dos for this project. Some are more difficult than others but they are all significant
 
-### Support SSL or TLS Encryption
-We need to support SSL or TLS encryption of the data being streamed from our Android App to the MQTT broker.
-
-### Create a JSON schema
-This schema will serve as the universal structure for data being sent through our network
+### Encrypt data from DCAPP
+We need to encrypt all data published by DCAPP.
 
 ### Polish the wiki
 Keep this place nice and up to date so people don't have to waste time looking for information else where.
