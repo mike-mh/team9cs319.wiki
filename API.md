@@ -58,6 +58,7 @@
 ```
 ----------------------------
 `GET http://localhost:3000/api/get-data/inc2/1457500000000/1457500100000/20000`
+
 this limits the response to 300 entries
 
 ```
@@ -101,6 +102,7 @@ this limits the response to 300 entries
 ```
 -----------
 `GET http://localhost:3000/api/get-spike-alert/randee/1457500004057/1457509951257`
+
 this limits the response to 20 entries
 
 ```
@@ -125,6 +127,7 @@ this limits the response to 20 entries
 ```
 ---------------
 `GET http://localhost:3000/api/get-recent`
+
 this limits the response to 100 entries
 
 ```
@@ -253,6 +256,7 @@ this limits the response to 100 entries
 ```
 ----------
 `GET http://localhost:3000/api/get-idle-alert/rand0/1457500000000/1457509999600`
+
 this limits the response to 20 entries
 
 ```
